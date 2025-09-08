@@ -1,0 +1,384 @@
+;#####################################################
+;## general information/instructions
+;#####################################################
+
+;## purpose of this file
+	;## the script uses this file to detect specific word patterns in data that was copied from the game-client in order to extract information
+	;## these patterns used to be hard-coded for English only, but they are now exposed in this txt-file and can be adapted to new target languages
+
+
+;## file structure
+	;## the script ignores TABs, empty lines, as well as lines/sections marked as comments (;##)
+	;## the file is divided into [sections]: don't change them unless stated otherwise
+	;## each non-comment line in this file is a key/value pair, divided into two parts:
+		;##	key		=	value
+		;## some keys don't require a value
+
+
+;## map-mods will be grouped into these 5 categories
+;## do not translate these here or in the map-mods section further below
+
+[mod types]
+player
+monsters
+bosses
+area
+
+
+;## from this point onwards, the [section] will be the strings of map-mods as they are displayed on map-items
+;## replace those strings with the corresponding strings of the target language and use placeholders where applicable
+
+;## each mod belongs to a type (from the five in the [mod types] section above)
+;## do not change the type values
+
+;## each mod has a short text-string that will be used in the map-info panel instead of the full mod-text
+;## %-signs will be replaced by the actual %-roll of the map-mod, e.g. "ele reflect: %" -> "ele reflect: 15%"
+;## try to trim down the text-strings as much as possible in order to keep the map-info panel compact
+
+[unknown mod]			;## do not translate this line
+type	=	area
+text	=	unknown mods:
+ID	=	000
+
+[此區域的物品數量增加 #]
+type	=	area
+text	=	物品數量: +%
+ID	=	001
+
+[此區域的物品稀有度增加 #]
+type	=	area
+text	=	稀有度: +%
+ID	=	002
+
+[本區域中金幣的掉落量增加 #]
+type	=	area
+text	=	金幣: +%
+ID	=	003
+
+[在你的地圖中獲得的經驗增加 #]
+type	=	player
+text	=	經驗: +%
+ID	=	004
+
+[增加 # 怪物群大小]
+type	=	monsters
+text	=	怪群: +%
+ID	=	005
+
+[# increased number of Monster Packs]
+type	=	monsters
+text	=	extra packs: +%
+ID	=	006
+
+[# increased amount of Chests]
+type	=	area
+text	=	extra chests: +%
+ID	=	007
+
+[魔法怪物多 #]
+type	=	monsters
+text	=	魔法怪物多: +%
+ID	=	008
+
+[增加 # 稀有怪物的數量]
+type	=	monsters
+text	=	稀有怪物多: +%
+ID	=	009
+
+[增加 # 魔法寶箱]
+type	=	area
+text	=	魔法寶箱: +%
+ID	=	010
+
+[area contains # additional magic chests]
+type	=	area
+text	=	magic chests: +
+ID	=	010
+
+[# increased amount of Rare Chests]
+type	=	area
+text	=	rare chests: +%
+ID	=	011
+
+[area contains # additional rare chests]
+type	=	area
+text	=	rare chests: +
+ID	=	011
+
+[# increased Magic Pack Size]
+type	=	monsters
+text	=	magic pack size: +%
+ID	=	012
+
+[Rare Monsters have # additional Modifier]
+type	=	monsters
+text	=	mods on rares: +
+ID	=	013
+
+[區域含有 # 個額外神殿]
+type	=	area
+text	=	extra shrine
+ID	=	014
+
+[區域含有 # 個額外保險箱]
+type	=	area
+text	=	額外保險箱
+ID	=	015
+
+[區域含有 1 個額外精髓]
+type	=	area
+text	=	額外精髓
+ID	=	016
+
+[區域含有額外 # 群亡靈]
+type	=	monsters
+text	=	亡靈群
+ID	=	017
+
+[區域含有額外 # 群野獸]
+type	=	monsters
+text	=	野獸群
+ID	=	018
+
+[區域含有額外 # 群艾茲麥怪物]
+type	=	monsters
+text	=	艾茲麥怪群
+ID	=	019
+
+[區域含有額外 # 群法里登怪物]
+type	=	monsters
+text	=	法里登怪群
+ID	=	020
+
+[區域含有額外 # 群瓦爾怪物]
+type	=	monsters
+text	=	瓦爾怪群
+ID	=	021
+
+[區域含有額外 # 群鍛鐵守衛]
+type	=	monsters
+text	=	鍛鐵怪群
+ID	=	022
+
+[區域含有額外 # 群染疫的怪物]
+type	=	monsters
+text	=	染疫怪群
+ID	=	023
+
+[區域含有額外 # 群超越的怪物]
+type	=	monsters
+text	=	超越怪群
+ID	=	024
+
+[區域含有額外 # 群刺荊怪物]
+type	=	monsters
+text	=	刺荊怪群
+ID	=	025
+
+[怪物造成相當於傷害 # 的額外火焰傷害]
+type	=	monsters
+text	=	額外火傷: +%
+ID	=	026
+
+[怪物造成相當於傷害 # 的額冰冷焰傷害]
+type	=	monsters
+text	=	extra cold dmg: +%
+ID	=	027
+
+[怪物造成相當於傷害 # 的額外閃電傷害]
+type	=	monsters
+text	=	extra light dmg: +%
+ID	=	028
+
+[增加 # 怪物傷害]
+type	=	monsters
+text	=	怪物增傷: +%
+ID	=	029
+
+[怪物攻擊速度增加 # |增加 # 怪物移動速度|增加 # 怪物施放速度]
+type	=	monsters
+text	=	怪物速度: +%
+ID	=	030
+
+[怪物的暴擊率增加 #|# 怪物暴擊傷害加成]
+type	=	monsters
+text	=	暴率暴加: +%
+ID	=	031
+
+[# 更多怪物生命]
+type	=	monsters
+text	=	怪物生命: %
+ID	=	032
+
+[怪物的元素抗性 %]
+type	=	monsters
+text	=	怪物抗性: +%
+ID	=	033
+
+[怪物為裝甲]
+type	=	monsters
+text	=	怪物為裝甲
+ID	=	034
+
+[怪物為閃避]
+type	=	monsters
+text	=	怪物為閃避
+ID	=	035
+
+[怪物獲得相當於最大生命 # 的額外最大能量護盾]
+type	=	monsters
+text	=	怪物能盾: %
+ID	=	036
+
+[怪物有 # 機率在擊中時引起中毒]
+type	=	monsters
+text	=	中毒機率: %
+ID	=	037
+
+[怪物有 # 機率在擊中時引起流血]
+type	=	monsters
+text	=	流血機率: %
+ID	=	038
+
+[怪物異常狀態門檻增加 #|怪物的暈眩門檻增加 #]
+type	=	monsters
+text	=	異常/暈眩門檻: +%
+ID	=	039
+
+[怪物破壞的護甲值相當於造成的 # 物理傷害]
+type	=	monsters
+text	=	破甲傷害: %
+ID	=	040
+
+[怪物增加 # 命中值]
+type	=	monsters
+text	=	怪物命中: %
+ID	=	041
+
+[怪物造成相當於傷害 # 的額外混沌傷害]
+type	=	monsters
+text	=	混沌傷害: +%
+ID	=	042
+
+[怪物的暈眩累積增加 #]
+type	=	monsters
+text	=	暈眩累積: +%
+ID	=	043
+
+[怪物的冰凍累積增加 #|怪物造成的易燃幅度增加 #|怪物的感電機率增加 #]
+type	=	monsters
+text	=	冰凍/易燃/感電累積: +%
+ID	=	044
+
+[怪物發射 # 額外投射物]
+type	=	monsters
+text	=	額外投射物: +
+ID	=	045
+
+[增加怪物 # 範圍效果]
+type	=	monsters
+text	=	範圍效果: +%
+ID	=	046
+
+[玩家正在持續被衰弱詛咒]
+type	=	player
+text	=	衰弱詛咒
+ID	=	047
+
+[玩家正在持續被時空鎖鏈詛咒]
+type	=	player
+text	=	時空鎖鏈詛咒
+ID	=	048
+
+[玩家正在持續被元素要害詛咒]
+type	=	player
+text	=	元素要害詛咒
+ID	=	049
+
+[區域內有多個點燃地面]
+type	=	area
+text	=	點燃地面
+ID	=	050
+
+[區域會有多塊冰緩地面]
+type	=	area
+text	=	冰緩地面
+ID	=	051
+
+[區域會有多塊感電地面]
+type	=	area
+text	=	感電地面
+ID	=	052
+
+[怪物傷害穿透 # 元素抗性]
+type	=	monsters
+text	=	元素穿抗: %
+ID	=	053
+
+[玩家 # 最大抗性]
+type	=	player
+text	=	玩家大抗: -%
+ID	=	054
+
+[玩家獲得的藥劑充能減少 #]
+type	=	player
+text	=	flask charges: -%
+ID	=	055
+
+[玩家擁有 # 更少生命和能量護盾恢復率]
+type	=	player
+text	=	less recovery: %
+ID	=	056
+
+[玩家有 # 更少冷卻時間恢復速度]
+type	=	player
+text	=	less cdr: %
+ID	=	057
+
+[怪物遭暴擊時，承受的額外傷害減少 #]
+type	=	monsters
+text	=	暴擊抗性: +%
+ID	=	058
+
+[怪物身上的詛咒具有 # 更少效果]
+type	=	player
+text	=	更少詛咒效果: %
+ID	=	059
+
+[怪物擊中時有 # 機率偷取暴擊、狂怒和耐力球]
+type	=	monsters
+text	=	怪物偷球: %
+ID	=	060
+
+
+;## ID 2XX for delirium mods
+
+[區域中玩家的譫妄為 #]
+type	=	player
+text	=	譫妄s: %
+ID	=	201
+
+[在地區裡找到的換界石增加 #]
+type	=	area
+text	=	換界石: +%
+ID	=	202
+
+[在地區裡找到的先行者碑牌增加 #]
+type	=	area
+text	=	先行者碑牌: +%
+ID	=	203
+
+[增加 # 你地圖中掉落幻像斷片的堆疊數量]
+type	=	area
+text	=	幻像斷片: +%
+ID	=	204
+
+[稀有怪物有 # 機率有 1 個額外詞綴]
+type	=	monsters
+text	=	稀有怪物+1詞: +%
+ID	=	205
+
+[傳奇怪物會擁有 # 個額外的詞綴]
+type	=	monsters
+text	=	傳奇怪物詞綴: +
+ID	=	206
